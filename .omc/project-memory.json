@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1795603696109,
+  "lastScanned": 1795868684623,
   "projectRoot": "/Users/tianchenwu/Projects/personal/awesome-agentic",
   "techStack": {
     "languages": [],
@@ -29,72 +29,53 @@
   },
   "customNotes": [],
   "directoryMap": {
-    "code-agent": {
-      "path": "code-agent",
+    "agent": {
+      "path": "agent",
       "purpose": null,
       "fileCount": 2,
-      "lastAccessed": 1795603696101,
+      "lastAccessed": 1795868684617,
       "keyFiles": [
         "README.md",
-        "loop-engineering.md"
+        "agent-loop.md"
       ]
     },
     "framework": {
       "path": "framework",
       "purpose": null,
       "fileCount": 1,
-      "lastAccessed": 1795603696101,
+      "lastAccessed": 1795868684617,
       "keyFiles": [
         "LangGraph.md"
-      ]
-    },
-    "llm": {
-      "path": "llm",
-      "purpose": null,
-      "fileCount": 1,
-      "lastAccessed": 1795603696102,
-      "keyFiles": [
-        "README.md"
-      ]
-    },
-    "primitives": {
-      "path": "primitives",
-      "purpose": null,
-      "fileCount": 1,
-      "lastAccessed": 1795603696102,
-      "keyFiles": [
-        "README.md"
       ]
     },
     "provider-api": {
       "path": "provider-api",
       "purpose": null,
       "fileCount": 0,
-      "lastAccessed": 1795603696103,
+      "lastAccessed": 1795868684617,
       "keyFiles": []
     },
     "techniques": {
       "path": "techniques",
       "purpose": null,
       "fileCount": 1,
-      "lastAccessed": 1795603696103,
+      "lastAccessed": 1795868684617,
       "keyFiles": [
         "llm-eval.md"
       ]
-    },
-    "toolbox": {
-      "path": "toolbox",
-      "purpose": null,
-      "fileCount": 0,
-      "lastAccessed": 1795603696103,
-      "keyFiles": []
     }
   },
   "hotPaths": [
     {
       "path": "README.md",
-      "accessCount": 25,
-      "lastAccessed": 1795617529527,
+      "accessCount": 26,
+      "lastAccessed": 1796025725898,
+      "type": "file"
+    },
+    {
+      "path": "patterns/context-management/README.md",
+      "accessCount": 7,
+      "lastAccessed": 1797162126226,
       "type": "file"
     },
     {
@@ -104,15 +85,39 @@
       "type": "file"
     },
     {
+      "path": "patterns/context-management/observation-masking.md",
+      "accessCount": 5,
+      "lastAccessed": 1797161889287,
+      "type": "file"
+    },
+    {
       "path": "code-agent/mcp-and-lsp/README.md",
       "accessCount": 4,
       "lastAccessed": 1794741634073,
       "type": "file"
     },
     {
+      "path": "patterns/README.md",
+      "accessCount": 4,
+      "lastAccessed": 1797086352116,
+      "type": "file"
+    },
+    {
       "path": "code-agent/claude/README.md",
       "accessCount": 3,
       "lastAccessed": 1794741149280,
+      "type": "file"
+    },
+    {
+      "path": "patterns/context-management/compaction.md",
+      "accessCount": 3,
+      "lastAccessed": 1797161471670,
+      "type": "file"
+    },
+    {
+      "path": "scaffolding.md",
+      "accessCount": 3,
+      "lastAccessed": 1797165648757,
       "type": "file"
     },
     {
@@ -131,6 +136,60 @@
       "path": "techniques/protocol-mcp/mcp-apps.md",
       "accessCount": 2,
       "lastAccessed": 1794897671904,
+      "type": "file"
+    },
+    {
+      "path": "agent/types-of-the-agent/code-agent/patterns/prompt-chaining.md",
+      "accessCount": 2,
+      "lastAccessed": 1796993934149,
+      "type": "file"
+    },
+    {
+      "path": "agent/types-of-the-agent/code-agent/patterns/README.md",
+      "accessCount": 2,
+      "lastAccessed": 1796993981019,
+      "type": "file"
+    },
+    {
+      "path": "patterns/routing.md",
+      "accessCount": 2,
+      "lastAccessed": 1797085476357,
+      "type": "file"
+    },
+    {
+      "path": "patterns/parallization.md",
+      "accessCount": 2,
+      "lastAccessed": 1797085829528,
+      "type": "file"
+    },
+    {
+      "path": "patterns/orchastrator-worker.md",
+      "accessCount": 2,
+      "lastAccessed": 1797086351764,
+      "type": "file"
+    },
+    {
+      "path": "techniques/context-management/README.md",
+      "accessCount": 2,
+      "lastAccessed": 1797159470815,
+      "type": "file"
+    },
+    {
+      "path": "patterns/context-management/persistent-event-logs.md",
+      "accessCount": 2,
+      "lastAccessed": 1797159730848,
+      "type": "file"
+    },
+    {
+      "path": "patterns/context-management/memory-offloading.md",
+      "accessCount": 2,
+      "lastAccessed": 1797161202144,
+      "type": "file"
+    },
+    {
+      "path": "patterns/context-management/context-isolation.md",
+      "accessCount": 2,
+      "lastAccessed": 1797162125933,
       "type": "file"
     },
     {
@@ -197,6 +256,12 @@
       "path": "codegen.md",
       "accessCount": 1,
       "lastAccessed": 1794840853592,
+      "type": "file"
+    },
+    {
+      "path": "agent/types-of-the-agent/code-agent/README.md",
+      "accessCount": 1,
+      "lastAccessed": 1796739531350,
       "type": "file"
     }
   ],

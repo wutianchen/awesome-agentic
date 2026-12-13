@@ -1,0 +1,53 @@
+{
+  "agents": [
+    {
+      "agent_id": "a82da1c238a4edce3",
+      "agent_type": "unknown",
+      "started_at": "2026-12-13T11:05:21.522Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-13T11:05:21.522Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "a91e32804bfa1d74f",
+      "agent_type": "unknown",
+      "started_at": "2026-12-13T11:29:52.227Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-13T11:29:52.227Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "a0e0410e63ae430b7",
+      "agent_type": "unknown",
+      "started_at": "2026-12-13T11:34:21.898Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-13T11:34:21.898Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "ab2c3104f13630908",
+      "agent_type": "unknown",
+      "started_at": "2026-12-13T11:45:34.437Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-13T11:45:34.437Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "ab6998583d6be3316",
+      "agent_type": "unknown",
+      "started_at": "2026-12-13T12:39:10.108Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-13T12:39:10.108Z",
+      "duration_ms": 0
+    }
+  ],
+  "total_spawned": 0,
+  "total_completed": 5,
+  "total_failed": 0,
+  "last_updated": "2026-12-13T12:39:10.212Z"
+}

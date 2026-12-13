@@ -1,5 +1,8 @@
-# Harness Engineering
+# Context Management
 
+## Patterns
+
+* [Context Management Patterns](../../patterns/context-management/README.md)
 
 ## Reference
 

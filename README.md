@@ -79,6 +79,7 @@ Everything referenced in these notes, by kind. "Layer" refers to the table above
 | Model provider | [TypeSafe AI](https://typesafe.ai) | makes Jev, a decision model returning typed JSON; early access since 2026-09-15 — see [jev.md](jev.md) |
 | Model gateway | [OpenRouter](https://openrouter.ai/) · LiteLLM | one API in front of many providers (layer 1) |
 | Model gateway (third-party reseller) | [DefAPI](https://defapi.org/) | prepaid-credit gateway to OpenAI, Anthropic, Google, and TypeSafe models; run by KeyStorm LLC (Wyoming); its terms say provider brands "do not imply any endorsement", so it is not an official channel; few public reviews |
+| Inference provider | [Together AI](https://www.together.ai/) | cloud that hosts open-weight models (Llama, DeepSeek, Qwen and others) behind an OpenAI-compatible API, plus fine-tuning and GPU clusters (layer 1) |
 | Framework | LangChain / LangGraph · Vercel AI SDK | build your own general LLM apps (layer 2) |
 | Framework | [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | local-first personal AI agents from Stanford — see [jarvis.md](jarvis.md) |
 | Framework | [Letta](https://github.com/letta-ai/letta) | stateful agents with long-term memory |
