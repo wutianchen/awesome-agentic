@@ -100,6 +100,7 @@ Everything referenced in these notes, by kind. "Layer" refers to the table above
 | Organization | Nous Research · Hugging Face · OpenClaw Foundation · Stanford Hazy Research / Scaling Intelligence Lab · All Hands AI | makers of Hermes Agent, tau, OpenClaw, OpenJarvis, and OpenHands |
 
 
-## Papers
+## References
 
 * [REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS](https://arxiv.org/pdf/2210.03629)
+* [Prompt Engineering Guide](https://www.promptingguide.ai/)
